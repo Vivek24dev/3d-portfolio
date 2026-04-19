@@ -1,0 +1,28 @@
+<svg width="1200" height="900" viewBox="0 0 1200 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="900" rx="48" fill="#0C1020"/>
+  <rect x="60" y="60" width="1080" height="780" rx="34" fill="url(#bg)"/>
+  <circle cx="922" cy="224" r="168" fill="#5B7CFF" fill-opacity="0.18"/>
+  <circle cx="260" cy="660" r="220" fill="#30C5FF" fill-opacity="0.14"/>
+  <path d="M208 644C332 552 458 460 612 382C704 336 804 286 952 232" stroke="#77E1FF" stroke-width="10" stroke-linecap="round" stroke-dasharray="14 14"/>
+  <circle cx="210" cy="644" r="24" fill="#30C5FF"/>
+  <circle cx="610" cy="382" r="24" fill="#5B7CFF"/>
+  <circle cx="952" cy="232" r="24" fill="#8BB1FF"/>
+  <rect x="178" y="188" width="350" height="454" rx="34" fill="#121A33" stroke="#26345F" stroke-width="2"/>
+  <rect x="220" y="234" width="266" height="150" rx="26" fill="#1A2852"/>
+  <path d="M300 334L372 274L442 334" stroke="#77E1FF" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M462 274C452 288 442 302 442 330" stroke="#8BB1FF" stroke-width="18" stroke-linecap="round"/>
+  <rect x="232" y="438" width="194" height="24" rx="12" fill="#6AA8FF"/>
+  <rect x="232" y="486" width="150" height="24" rx="12" fill="#4068C9"/>
+  <rect x="650" y="258" width="330" height="210" rx="34" fill="#131C38" stroke="#2B3F76" stroke-width="2"/>
+  <rect x="708" y="322" width="214" height="18" rx="9" fill="#77E1FF"/>
+  <rect x="708" y="358" width="152" height="18" rx="9" fill="#5B7CFF"/>
+  <rect x="730" y="516" width="250" height="90" rx="30" fill="#1B2D58"/>
+  <text x="120" y="118" fill="#B5C7FF" font-family="Arial, sans-serif" font-size="34" letter-spacing="12">AI TRAVEL PLANNING</text>
+  <text x="120" y="790" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="82" font-weight="700">WANDERLUST AI</text>
+  <defs>
+    <linearGradient id="bg" x1="60" y1="60" x2="1140" y2="840" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#101735"/>
+      <stop offset="1" stop-color="#0A1022"/>
+    </linearGradient>
+  </defs>
+</svg>

@@ -1,0 +1,27 @@
+<svg width="1200" height="900" viewBox="0 0 1200 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="900" rx="48" fill="#08130B"/>
+  <rect x="60" y="60" width="1080" height="780" rx="34" fill="url(#bg)"/>
+  <path d="M120 650C260 560 360 580 470 520C590 455 695 455 820 520C920 572 1010 600 1080 596" stroke="#2BD26B" stroke-width="16" stroke-linecap="round"/>
+  <path d="M120 716C250 650 360 650 500 604C620 565 738 565 858 608C938 636 1010 650 1080 646" stroke="#59E07E" stroke-width="8" stroke-linecap="round" opacity="0.65"/>
+  <rect x="170" y="186" width="420" height="386" rx="34" fill="#0E1F13" stroke="#25492D" stroke-width="2"/>
+  <rect x="214" y="230" width="332" height="164" rx="24" fill="#14311D"/>
+  <path d="M280 394V324C280 279.817 315.817 244 360 244C404.183 244 440 279.817 440 324V394" stroke="#78F29C" stroke-width="24" stroke-linecap="round"/>
+  <path d="M360 316C360 286 385 266 418 266C412 300 399 327 360 344V316Z" fill="#2BD26B"/>
+  <path d="M360 340C360 302 334 277 294 272C300 317 316 349 360 366V340Z" fill="#59E07E"/>
+  <rect x="220" y="432" width="220" height="26" rx="13" fill="#1F5D31"/>
+  <rect x="220" y="480" width="160" height="26" rx="13" fill="#1B4F2B"/>
+  <rect x="670" y="202" width="360" height="108" rx="28" fill="#13321E" stroke="#285537" stroke-width="2"/>
+  <circle cx="740" cy="256" r="34" fill="#2BD26B"/>
+  <rect x="794" y="232" width="170" height="18" rx="9" fill="#78F29C"/>
+  <rect x="794" y="264" width="118" height="18" rx="9" fill="#4CD575"/>
+  <rect x="650" y="360" width="184" height="184" rx="28" fill="#122916"/>
+  <rect x="862" y="360" width="184" height="184" rx="28" fill="#122916"/>
+  <text x="120" y="118" fill="#B3E8C2" font-family="Arial, sans-serif" font-size="34" letter-spacing="12">SMART FARM OPERATIONS</text>
+  <text x="120" y="790" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="92" font-weight="700">FARMEASE</text>
+  <defs>
+    <linearGradient id="bg" x1="60" y1="60" x2="1140" y2="840" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0C1A10"/>
+      <stop offset="1" stop-color="#07110A"/>
+    </linearGradient>
+  </defs>
+</svg>
